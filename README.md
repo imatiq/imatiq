@@ -3,7 +3,6 @@
 <table>
   <tr>
     <td width="68%" align="left" valign="middle">
-      <p><strong>◈ &nbsp; 01000001 01001001 · 01000100 01000001 01010100 01000001 · 01010000 01011001 01010100 01001000 01001111 01001110</strong></p>
       <h1>Atiq Ur Rehman</h1>
       <h3>Artificial Intelligence Engineer<br />Data Analyst · Python Developer</h3>
       <p>Building intelligent systems and turning data into actionable insight.</p>
